@@ -1,0 +1,1 @@
+[Ссылка на инструкцию у Интегратора](https://netmonet.teamly.ru/space/864f9af1-12c7-439d-a6b7-b050b652001f/article/c3c01400-e533-57c8-993d-617ecf117d41)
